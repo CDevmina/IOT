@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expressway entrance · plate recognition</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Expressway entrance</p>
+      <h1>Vehicle and number plate recognition</h1>
+      <p class="lede">Pick a photo or upload your own. The entrance finds each vehicle, reads its Sri Lankan plate and flags vehicles that aren't allowed on the expressway.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="picker">
+      <h2>Try a sample</h2>
+      <div id="samples" class="samples"></div>
+      <label class="upload" id="drop">
+        <input type="file" id="file" accept="image/*" hidden>
+        <span><strong>Upload a photo</strong> or drop one here</span>
+      </label>
+    </section>
+
+    <section class="output" id="output" hidden>
+      <div class="frame">
+        <img id="result-image" alt="Annotated photo">
+        <div class="busy" id="busy" hidden><span></span>Reading plates…</div>
+      </div>
+      <div>
+        <h2>At the gate</h2>
+        <ul id="gate" class="gate"></ul>
+        <details>
+          <summary>Raw JSON</summary>
+          <pre id="json"></pre>
+        </details>
+      </div>
+    </section>
+    <p id="error" class="error" hidden></p>
+  </main>
+
+  <footer class="wrap">
+    YOLO11 for vehicles, a YOLOv8 plate detector and fast-plate-ocr for the text.
+    <a href="https://github.com/CDevmina/IOT">Source on GitHub</a> · <a href="/docs">API docs</a>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

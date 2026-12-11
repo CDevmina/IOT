@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+
+# Downloaded on first run
+models/yolo11*.pt
+*.onnx
+
+# Run output
+output/
+entries.csv
+*.mp4
