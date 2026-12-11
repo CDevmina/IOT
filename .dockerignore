@@ -1,0 +1,12 @@
+.git
+.github
+**/__pycache__
+**/*.egg-info
+.venv
+venv
+output
+docs
+tests
+*.mp4
+entries.csv
+models/yolo11*.pt
